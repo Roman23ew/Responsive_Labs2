@@ -26,6 +26,11 @@ body, html{
     gap: 16px;
 }
 
+.check {
+    position: absolute;
+    left: -500px;
+}
+
 @media (max-width: 45rem) {
     .nav-desktop {
         display: none;
