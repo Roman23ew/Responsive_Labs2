@@ -35,12 +35,48 @@ body, html{
     display: none;
 }
 
-@media (max-width: 45rem) {
+
+/* @media (max-width: 45rem) {
     .nav-desktop {
         display: none;
     }
     .nav-mobile {
         transform: translateX(0%);
     }
+} */
+
+@media (max-width: 45rem) {
+    .nav-desktop {
+        display: none;
+    }
+    
+    .nav-mobile {
+        transform: translateX(-150%);
+    }
+
+    .hamburger {
+        display: block;
+    }
+
+    .nav-icon-hamburger {
+        display: block;
+    }
+
+    .nav-icon-close {
+        display: none;
+    }
+
+    .check:checked ~ .hamburger .nav-icon-hamburger {
+    opacity: 0;
+    pointer-events: none;
+    visibility: hidden;
 }
 
+.check:checked ~ .hamburger .nav-icon-close {
+    display: block;
+}
+
+.check:checked ~ .nav-mobile {
+    transform: translateX(0%);
+}
+}
