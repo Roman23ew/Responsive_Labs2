@@ -37,3 +37,8 @@ body{
         transform: translateX(0%);
     }
 }
+
+.nav-mobile {
+    transform: translateX(-150%);
+    transition: transform .5s ease;
+}
